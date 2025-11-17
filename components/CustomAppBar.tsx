@@ -9,17 +9,24 @@ type Props = {
 
 export default function CustomAppBar({ navigation, back, title }: Props) {
   return (
-    <Appbar.Header>
+    <Appbar.Header style={{ backgroundColor: '#6809ecff' }}>
       {back ? (
-        <Appbar.BackAction onPress={() => navigation.goBack()} />
+        <Appbar.BackAction
+          onPress={() => navigation.goBack()}
+          color="#ffffff"
+        />
       ) : (
         <Appbar.Action
           icon="arrow-right"
           onPress={() => navigation.navigate('Second')}
+          color="#ffffffff"
         />
       )}
 
-      <Appbar.Content title={title} />
+      <Appbar.Content
+        title={title}
+        titleStyle={{ color: '#ffffff' }}
+      />
     </Appbar.Header>
   );
 }

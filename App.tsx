@@ -1,5 +1,5 @@
 import { Provider as PaperProvider } from 'react-native-paper';
-import StackNavigator from '../navigation/StackNavigator';
+import StackNavigator from './navigation/StackNavigator';
 
 export default function App() {
   return (
